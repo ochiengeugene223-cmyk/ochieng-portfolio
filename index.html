@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Developer & Creative</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #172337;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .hero {
+            min-height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p, .about p {
+            max-width: 650px;
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 11px 20px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            width: fit-content;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill, .project {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 9px;
+            flex: 1 1 220px;
+        }
+
+        .project p {
+            color: #cbd5e1;
+            margin: 12px 0;
+        }
+
+        .project a {
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #172337;
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Eugine Ochieng</span></h1>
+    <h2>Student | Beginner Developer | Creative</h2>
+    <p>
+        I enjoy combining technology and creativity to build useful
+        digital experiences. I'm learning software development while
+        studying Film Production and Animation.
+    </p>
+    <a class="button" href="#projects">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a student at Multimedia University of Kenya pursuing a
+        BA in Film Production and Animation. I'm developing my skills
+        in programming, web development, multimedia production and
+        digital creativity. I enjoy learning through practical projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">Flask</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Adobe Premiere Pro</div>
+        <div class="skill">After Effects</div>
+        <div class="skill">CapCut</div>
+        <div class="skill">Canva</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>My Budget Tracker</h3>
+            <p>
+                A Flask-based application for managing income,
+                expenses, savings and financial reports. Built using
+                Python, SQLite, HTML, CSS and JavaScript.
+            </p>
+            <a href="https://python-projects-w1bh.onrender.com"
+               target="_blank">Live Demo</a>
+            <br>
+            <a href="https://github.com/ochiengeugene223-cmyk/python-projects"
+               target="_blank">GitHub Repository</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Eugine Ochieng | My Portfolio</p>
+</footer>
+
+</body>
+</html>
