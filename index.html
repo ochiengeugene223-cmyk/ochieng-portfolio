@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Developer & Creative</title>
+
+    <title>Eugine Ochieng | Creative Developer</title>
 
     <style>
         * {
@@ -13,99 +13,217 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background: #101827;
-            color: #f1f5f9;
+            background: #0b1120;
+            color: #f8fafc;
             line-height: 1.7;
         }
 
         header {
-            padding: 22px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: #172337;
+            padding: 20px 8%;
+            background: #111a2e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #26334d;
         }
 
         header h2 {
-            color: #38bdf8;
+            color: #a78bfa;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
         }
 
         nav a {
-            color: white;
+            color: #cbd5e1;
             text-decoration: none;
-            margin-left: 18px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
         }
 
         section {
-            padding: 65px 8%;
+            padding: 80px 8%;
         }
 
         .hero {
-            min-height: 420px;
+            min-height: 540px;
             display: flex;
             flex-direction: column;
             justify-content: center;
+            background:
+                radial-gradient(circle at 85% 30%, #312e8140, transparent 35%),
+                #0b1120;
         }
 
-        .hero h1 {
-            font-size: 42px;
+        .intro {
+            color: #a78bfa;
+            font-weight: bold;
+            letter-spacing: 2px;
             margin-bottom: 15px;
         }
 
-        .hero span {
-            color: #38bdf8;
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.2;
+            margin-bottom: 18px;
         }
 
-        .hero p, .about p {
-            max-width: 650px;
-            color: #cbd5e1;
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero h2 {
+            color: #c4b5fd;
+            font-size: 21px;
+            margin-bottom: 18px;
+        }
+
+        .hero p,
+        .about p {
+            max-width: 680px;
+            color: #aebbd0;
         }
 
         .button {
             display: inline-block;
-            margin-top: 22px;
-            padding: 11px 20px;
-            background: #0284c7;
+            margin-top: 25px;
+            padding: 12px 23px;
+            background: #7c3aed;
             color: white;
             text-decoration: none;
-            border-radius: 6px;
+            border-radius: 7px;
             width: fit-content;
+            transition: 0.3s;
         }
 
-        h2 {
-            margin-bottom: 20px;
-            color: #38bdf8;
+        .button:hover {
+            background: #6d28d9;
+            transform: translateY(-3px);
         }
 
-        .skills, .projects {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 28px;
+            color: #a78bfa;
         }
 
-        .skill, .project {
-            background: #1e293b;
+        .about-card {
+            background: #151f35;
+            padding: 30px;
+            border: 1px solid #293650;
+            border-radius: 12px;
+            max-width: 850px;
+        }
+
+        .about-card p {
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+        }
+
+        .skill {
+            background: #151f35;
             padding: 20px;
+            border: 1px solid #293650;
             border-radius: 9px;
-            flex: 1 1 220px;
+            text-align: center;
+            color: #e2e8f0;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            border-color: #a78bfa;
+            transform: translateY(-4px);
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .project {
+            background: #151f35;
+            border: 1px solid #293650;
+            border-radius: 12px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #a78bfa;
+        }
+
+        .project h3 {
+            color: #f8fafc;
+            margin-bottom: 12px;
         }
 
         .project p {
-            color: #cbd5e1;
-            margin: 12px 0;
+            color: #aebbd0;
+            margin-bottom: 18px;
         }
 
         .project a {
-            color: #38bdf8;
+            color: #c4b5fd;
+            text-decoration: none;
+            display: inline-block;
+            margin: 5px 0;
+        }
+
+        .project a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .contact-card {
+            background: #151f35;
+            border: 1px solid #293650;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 650px;
+        }
+
+        .contact-card p {
+            color: #cbd5e1;
+            margin-bottom: 12px;
+        }
+
+        .contact-card a {
+            color: #c4b5fd;
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
         }
 
         footer {
             text-align: center;
             padding: 25px;
-            background: #172337;
-            color: #cbd5e1;
+            background: #111a2e;
+            color: #94a3b8;
+            border-top: 1px solid #26334d;
         }
 
         @media (max-width: 650px) {
@@ -114,12 +232,22 @@
                 gap: 12px;
             }
 
-            nav a {
-                margin: 0 6px;
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 14px;
             }
 
-            .hero h1 {
-                font-size: 32px;
+            section {
+                padding: 60px 6%;
+            }
+
+            .hero {
+                min-height: 450px;
+            }
+
+            .hero h2 {
+                font-size: 18px;
             }
         }
     </style>
@@ -128,72 +256,156 @@
 <body>
 
 <header>
-    <h2>My Portfolio</h2>
+    <h2>Eugine Ochieng</h2>
+
     <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <section class="hero">
+
+    <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
     <h1>Hello, I'm <span>Eugine Ochieng</span></h1>
-    <h2>Student | Beginner Developer | Creative</h2>
+
+    <h2>Film Production & Animation Student | Aspiring Developer</h2>
+
     <p>
-        I enjoy combining technology and creativity to build useful
-        digital experiences. I'm learning software development while
-        studying Film Production and Animation.
+        I combine creativity and technology to explore new ideas
+        and build useful digital experiences. I'm passionate about
+        multimedia production, programming and continuous learning.
     </p>
-    <a class="button" href="#projects">Explore My Projects</a>
+
+    <a class="button" href="#projects">Explore My Work</a>
+
 </section>
 
-<section class="about" id="about">
-    <h2>About Me</h2>
-    <p>
-        I'm a student at Multimedia University of Kenya pursuing a
-        BA in Film Production and Animation. I'm developing my skills
-        in programming, web development, multimedia production and
-        digital creativity. I enjoy learning through practical projects.
-    </p>
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-card">
+        <p>
+            I'm a second-year student at Multimedia University of Kenya,
+            pursuing a BA in Film Production and Animation.
+            I have an interest in both creative media and technology.
+
+            <br><br>
+
+            Through practical learning, I've been developing skills
+            in Python, web development, multimedia production and
+            digital design. I enjoy working on projects that allow
+            me to apply what I learn, solve problems and grow creatively.
+
+            <br><br>
+
+            My goal is to continue improving my technical and creative
+            abilities while building meaningful projects.
+        </p>
+    </div>
+
 </section>
 
 <section id="skills">
-    <h2>My Skills</h2>
+
+    <h2 class="section-title">My Skills</h2>
+
     <div class="skills">
         <div class="skill">Python</div>
         <div class="skill">Flask</div>
+        <div class="skill">SQLite</div>
         <div class="skill">HTML</div>
         <div class="skill">CSS</div>
         <div class="skill">JavaScript</div>
+        <div class="skill">Git & GitHub</div>
         <div class="skill">Adobe Premiere Pro</div>
         <div class="skill">After Effects</div>
         <div class="skill">CapCut</div>
         <div class="skill">Canva</div>
     </div>
+
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
+
+    <h2 class="section-title">Featured Project</h2>
 
     <div class="projects">
+
         <div class="project">
+
             <h3>My Budget Tracker</h3>
+
             <p>
-                A Flask-based application for managing income,
-                expenses, savings and financial reports. Built using
-                Python, SQLite, HTML, CSS and JavaScript.
+                A personal finance management web application built
+                using Python, Flask, SQLite, HTML, CSS and JavaScript.
+                It helps users track income, expenses, savings and
+                financial activity through an interactive dashboard.
             </p>
+
+            <p>
+                The application also includes spending charts,
+                savings history, PDF reports and Excel exports.
+            </p>
+
             <a href="https://python-projects-w1bh.onrender.com"
-               target="_blank">Live Demo</a>
+               target="_blank" rel="noopener noreferrer">
+                View Live Demo →
+            </a>
+
             <br>
+
             <a href="https://github.com/ochiengeugene223-cmyk/python-projects"
-               target="_blank">GitHub Repository</a>
+               target="_blank" rel="noopener noreferrer">
+                View Source Code →
+            </a>
+
         </div>
+
     </div>
+
+</section>
+
+<section id="contact">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <div class="contact-card">
+
+        <p>
+            Thank you for visiting my portfolio.
+            Feel free to reach out for collaboration,
+            opportunities or conversations about technology
+            and creative media.
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:ochiengeugene@gmail.com">
+                ochiengeugene@gmail.com
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/ochiengeugene223-cmyk"
+               target="_blank" rel="noopener noreferrer">
+                View My GitHub Profile →
+            </a>
+        </p>
+
+    </div>
+
 </section>
 
 <footer>
-    <p>© 2026 Eugine Ochieng | My Portfolio</p>
+
+    <p>© 2026 Eugine Ochieng. All Rights Reserved.</p>
+
 </footer>
 
 </body>
