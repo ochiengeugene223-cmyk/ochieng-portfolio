@@ -201,7 +201,15 @@ section {
     margin: 15px 0;
     border: 1px solid #293650;
 }
-
+.project-video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+    border: 1px solid #293650;
+    background: #000;
+}
 .project p {
     color: #aebbd0;
     margin-bottom: 18px;
@@ -364,7 +372,7 @@ footer {
         <div class="project">
 
             <h3>My Budget Tracker</h3>
-            <img src="dashboard.png" alt="My Budget Tracker dashboard" class="project-image">
+            <img src="./dashboard.png" alt="My Budget Tracker dashboard" class="project-image">
 
             <p>
                 A personal finance management web application built
@@ -391,7 +399,25 @@ footer {
             </a>
 
         </div>
+        <div class="project">
 
+            <h3>Individual Sound Design Project</h3>
+
+            <video class="project-video" controls preload="metadata">
+                <source src="./sound-design-project.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+
+            <p>
+                An individual film production project focused on
+                sound design. I worked on the audio elements to
+                complement the visuals and create a more engaging
+                viewing experience.
+            </p>
+
+            <p><strong>My Role:</strong> Sound Designer</p>
+
+        </div>
     </div>
 
 </section>
